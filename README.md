@@ -1,6 +1,21 @@
+# v0.2 — Anime visual edition
+
+Three-series visual refresh: added My Hero Academia and crossover artwork alongside the existing One Punch Man and Jujutsu Kaisen panels. No changes to lessons, trivia, checklists or progress logic.
+
+Current development release. Previous v0.1 documentation and history follow below.
+
+## v0.2 changelog
+
+- Added ten locally hosted AI-generated One Punch Man, Jujutsu Kaisen and My Hero Academia fan-art panels across all phases, lessons and reference guides.
+- Removed the initially proposed C/B/A/S ranks and gamified labels during v0.2 development. Anime is a visual theme only; practical progress indicators remain.
+- Retained original photograph, checklist IDs, progress storage, lessons, trivia and sources.
+- Added shared hero stylesheet and WebP artwork under `assets/`. Upload this folder too.
+- Unofficial fan project; character rights remain with their owners. Public redistribution may require permission.
+- Browser rendering and external links remain to be audited.
+
 # Thomas’s Gaming Rig Launch Academy
 
-**Version 0.1 — Tech Trivia Edition | December 7, 2026**
+**Version 0.2 — Anime visual edition | December 7, 2026**
 
 A self-paced Windows 11 Home gaming and technology adventure for Thomas and Dad. The goal is to get gaming safely first, then develop computer literacy, security habits and creative skills.
 
@@ -69,11 +84,14 @@ Earlier labels below identify development snapshots, not formal releases or conf
 | Former v1.3 | Revised email mission for existing Apple, Google and Proton accounts; Thunderbird, optional Outlook and email-client safety; 60 lesson pages retained. |
 | v0.1 consolidated | Reset version scheme for pre-Christmas development; reorganized into four phases with gaming first; 14 missions and 64 lesson pages; dedicated Redstone and hardware learning; phase milestones; six reference guides; Steam excluded from active progress. |
 | v0.1 trivia | Added 60 optional questions across all 14 missions, revealable answers, explanations and sources; seventh reference guide (trivia index). |
-| v0.1 documentation (current) | Expanded README with capability inventory, deployment instructions, historical changelog, audit notes and release roadmap. No website behavior changed in this documentation revision. |
+| v0.1 documentation | Expanded README with capability inventory, deployment instructions, historical changelog, audit notes and release roadmap. No website behavior changed in this documentation revision. |
+
+| v0.2 (current) | Added locally hosted One Punch Man, Jujutsu Kaisen and My Hero Academia artwork and shared styling; removed experimental ranks and gamified labels; preserved all learning content and functional progress tracking. |
 
 ## Release roadmap
 
-- **v0.1:** Current consolidated development edition.
+- **v0.1:** Consolidated development edition.
+- **v0.2:** Current edition; anime artwork without rankings.
 - **v0.2, v0.3, etc.:** Pre-Christmas refinements as needed.
 - **v1.0:** Planned official release on December 25, 2026.
 - **v1.0.1, etc.:** Post-release corrections; **v1.1, etc.:** incremental enhancements; **v2.0:** major redesign if needed.
